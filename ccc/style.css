@@ -1,0 +1,54 @@
+/* ... (оставь предыдущие стили для body и slider) ... */
+
+body {
+    margin: 0;
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column; /* Чтобы футер был под слайдером */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.slider-container {
+    flex-grow: 1; /* Занимает всё свободное место */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+}
+
+.slider img {
+    display: none;
+    max-width: 100%;
+    max-height: 70vh; /* Чуть уменьшил, чтобы хватило места для текста */
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.7);
+}
+
+.slider img.active {
+    display: block;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    background: #111;
+    border-top: 1px solid #333;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+    color: #888;
+}
+
+footer strong {
+    color: #fff;
+}
